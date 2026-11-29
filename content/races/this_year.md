@@ -1,5 +1,5 @@
 Title: Races in 2026
-date: 2026-10-31
+date: 2026-11-29
 tags: running
 
 <html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
@@ -117,7 +117,7 @@ tags: running
             <td> <a href="https://run-minnesota.org/black-friday-5k/">Black Friday 5K</a> </td>
             <td> St. Paul, MN </td>
             <td><center> 5 km</td>
-            <td></td>
+            <td><center><a href="https://www.strava.com/activities/21143829178" target="_blank">20:00</a></td>
         </tr>
 
     </table>
