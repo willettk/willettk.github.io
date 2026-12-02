@@ -117,7 +117,7 @@ tags: running
             <td> <a href="https://run-minnesota.org/black-friday-5k/">Black Friday 5K</a> </td>
             <td> St. Paul, MN </td>
             <td><center> 5 km</td>
-            <td><center><a href="https://www.strava.com/activities/21143829178" target="_blank">20:00</a></td>
+            <td><center><a href="https://www.strava.com/activities/21143829178" target="_blank">20:01</a></td>
         </tr>
 
     </table>

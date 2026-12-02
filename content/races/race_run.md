@@ -2714,9 +2714,9 @@ tags: running
             <td> 5 </td>
             <td> 3.1 </td>
             <td> 6:26 </td>
-            <td><center><a href="https://www.strava.com/activities/21143829178" target="_blank">20:00</a></td>
-            <td>6</td><td></td>
-            <td></td><td></td><td></td>
+            <td><center><a href="https://www.strava.com/activities/21143829178" target="_blank">20:01</a></td>
+            <td>6</td><td>64</td>
+            <td>6</td><td>44</td><td>M</td>
         </tr>
     </tbody>
 </table>
